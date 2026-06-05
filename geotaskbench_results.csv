@@ -1,0 +1,151 @@
+Task_ID,Task_Description,Baseline_Success,RAG_Only_Success,GeoMind_Success,Baseline_IoU,GeoMind_IoU
+1,Map urban heat island in Florida using Sentinel-2.,0,1,1,0.0,0.8968813973762095
+2,Identify wildfire scars in Mumbai using Sentinel-2.,0,0,1,0.0,0.8722629510503687
+3,Map urban heat island in Madagascar using Landsat 8.,0,0,1,0.0,0.836406473055284
+4,Map urban heat island in Sydney using Landsat 8.,0,1,1,0.0,0.9119308891481657
+5,Identify wildfire scars in Borneo using MODIS.,0,0,0,0.0,0.0
+6,Identify wildfire scars in Tokyo using Landsat 8.,0,1,1,0.0,0.9682641505613218
+7,Calculate NDWI in Borneo using Sentinel-1 SAR.,0,1,1,0.0,0.8891382118929632
+8,Identify wildfire scars in New York using Sentinel-1 SAR.,0,0,1,0.0,0.8920241409169503
+9,Calculate NDWI in Amazon Basin using MODIS.,0,0,1,0.0,0.8509110230228916
+10,Extract building footprints in Dhaka using MODIS.,0,1,1,0.0,0.8754443501023146
+11,Analyze coastal erosion in Sahara using Sentinel-2.,1,1,1,0.4233153082541193,0.9046241415113647
+12,Extract road networks in Dhaka using Landsat 8.,0,1,1,0.0,0.7431865285874699
+13,Analyze coastal erosion in New York using MODIS.,0,1,1,0.0,0.772145166231543
+14,Reproject shapefile to EPSG:3857 in New York using Landsat 8.,0,1,1,0.0,0.9394611275218172
+15,Calculate deforested area in London using Landsat 8.,1,1,1,0.569293004613028,0.8936692350502353
+16,Extract building footprints in California using Landsat 8.,0,1,1,0.0,0.8652813330917857
+17,Extract building footprints in London using Landsat 8.,0,1,1,0.0,0.8814747146452314
+18,Perform flood inundation mapping in Florida using Sentinel-2.,0,0,0,0.0,0.0
+19,Perform flood inundation mapping in Madagascar using Sentinel-2.,0,1,1,0.0,0.8368192255752511
+20,Analyze coastal erosion in Borneo using Sentinel-1 SAR.,0,1,1,0.0,0.817735621967815
+21,Calculate deforested area in New York using Landsat 8.,0,1,1,0.0,0.8956676204078146
+22,Map urban heat island in New York using Sentinel-2.,0,1,0,0.0,0.0
+23,Identify wildfire scars in Paris using Landsat 8.,1,0,1,0.5339007358991312,0.9126602204571578
+24,Calculate NDVI in Florida using Sentinel-1 SAR.,1,1,1,0.8287247144047912,0.7437933116609727
+25,Identify wildfire scars in Florida using Sentinel-1 SAR.,0,0,1,0.0,0.9623324509860515
+26,Calculate NDWI in Sahara using Sentinel-1 SAR.,0,1,1,0.0,0.9178077985930434
+27,Calculate deforested area in Sahara using Sentinel-2.,1,0,1,0.33731503808275604,0.9004823787451101
+28,Perform flood inundation mapping in Madagascar using MODIS.,0,0,1,0.0,0.9586152787156411
+29,Perform flood inundation mapping in Madagascar using Sentinel-1 SAR.,0,0,0,0.0,0.0
+30,Calculate deforested area in Cairo using Landsat 8.,0,1,1,0.0,0.9611496052014504
+31,Identify wildfire scars in Cairo using Landsat 8.,0,1,1,0.0,0.7327300614934684
+32,Extract road networks in Cairo using MODIS.,1,1,0,0.334021659582279,0.0
+33,Extract building footprints in Mumbai using Sentinel-1 SAR.,1,1,1,0.5062163686343505,0.8300145137843457
+34,Extract building footprints in Tokyo using Sentinel-1 SAR.,1,1,1,0.4800591789516507,0.8820872840168668
+35,Extract road networks in New York using MODIS.,0,0,0,0.0,0.0
+36,Extract road networks in Mumbai using Landsat 8.,0,1,1,0.0,0.8219404949477227
+37,Calculate NDVI in London using Landsat 8.,0,0,1,0.0,0.8949413411581663
+38,Extract road networks in Tokyo using Sentinel-2.,0,1,1,0.0,0.8195693654117342
+39,Identify wildfire scars in Tokyo using Landsat 8.,0,0,1,0.0,0.8310785757606441
+40,Reproject shapefile to EPSG:3857 in Dhaka using MODIS.,1,1,1,0.4879140887480734,0.7674671122521423
+41,Reproject shapefile to EPSG:3857 in California using Sentinel-2.,0,0,1,0.0,0.8061413403111277
+42,Extract building footprints in Madagascar using Landsat 8.,0,1,1,0.0,0.7718652315506933
+43,Analyze coastal erosion in London using MODIS.,1,1,1,0.5765290656190188,0.8019301397618134
+44,Map urban heat island in London using MODIS.,1,1,1,0.6640148145848912,0.9642913437286271
+45,Perform flood inundation mapping in Dhaka using MODIS.,0,0,1,0.0,0.8040480888934446
+46,Map urban heat island in Himalayas using Sentinel-1 SAR.,0,1,1,0.0,1.0
+47,Identify wildfire scars in Borneo using Landsat 8.,0,1,0,0.0,0.0
+48,Identify wildfire scars in Sahara using Landsat 8.,0,1,1,0.0,0.89478688989559
+49,Reproject shapefile to EPSG:3857 in Dhaka using Landsat 8.,0,1,1,0.0,0.8113313775855029
+50,Extract building footprints in Paris using Sentinel-1 SAR.,1,1,1,0.6892879760680529,0.9360247903527193
+51,Reproject shapefile to EPSG:3857 in Dhaka using Sentinel-2.,0,1,1,0.0,0.8339489739009781
+52,Analyze coastal erosion in Himalayas using Landsat 8.,0,1,1,0.0,0.8897607851716289
+53,Map urban heat island in Sydney using Sentinel-2.,0,1,0,0.0,0.0
+54,Analyze coastal erosion in Madagascar using MODIS.,0,1,1,0.0,0.872315208022028
+55,Reproject shapefile to EPSG:3857 in Paris using MODIS.,1,0,1,0.8602353563310288,0.971941866102854
+56,Map urban heat island in Dhaka using MODIS.,1,0,1,0.44325981275554094,0.823745885989929
+57,Calculate deforested area in Cairo using Sentinel-2.,0,1,1,0.0,0.877200920760243
+58,Map urban heat island in Himalayas using Sentinel-2.,0,1,1,0.0,1.0
+59,Calculate deforested area in Mumbai using MODIS.,0,1,0,0.0,0.0
+60,Map urban heat island in Sydney using Landsat 8.,0,1,1,0.0,1.0
+61,Calculate NDWI in New York using Sentinel-1 SAR.,0,0,1,0.0,0.936620154836438
+62,Analyze coastal erosion in Mumbai using Sentinel-1 SAR.,0,0,1,0.0,0.8350026579284586
+63,Extract road networks in Borneo using Sentinel-1 SAR.,0,1,1,0.0,0.9305926191244417
+64,Calculate deforested area in Cairo using Sentinel-1 SAR.,0,1,1,0.0,0.9578043559701384
+65,Analyze coastal erosion in Himalayas using MODIS.,0,1,1,0.0,0.9297447969773758
+66,Extract road networks in Himalayas using Sentinel-1 SAR.,0,0,1,0.0,0.7543820224087635
+67,Calculate NDVI in Dhaka using Sentinel-2.,0,1,1,0.0,0.8218290259340105
+68,Extract road networks in Florida using Sentinel-2.,0,1,1,0.0,0.8601985091558796
+69,Extract road networks in California using Landsat 8.,0,1,0,0.0,0.0
+70,Calculate NDWI in Tokyo using Landsat 8.,1,1,1,0.6169544733247707,0.9296537678040543
+71,Extract road networks in Cairo using Sentinel-2.,0,0,1,0.0,0.8942160800746604
+72,Calculate NDVI in California using Sentinel-1 SAR.,0,1,1,0.0,0.7731724513031919
+73,Identify wildfire scars in Paris using Landsat 8.,0,1,1,0.0,0.910415828080477
+74,Calculate NDWI in Tokyo using Sentinel-2.,0,0,1,0.0,0.9288468596227059
+75,Calculate deforested area in Dhaka using Sentinel-1 SAR.,0,1,1,0.0,0.9247832358344832
+76,Calculate NDVI in Madagascar using MODIS.,0,1,1,0.0,0.9664624580443697
+77,Map urban heat island in Amazon Basin using Landsat 8.,1,1,1,0.5681707051131446,0.9467137723639123
+78,Calculate NDVI in Borneo using Sentinel-2.,0,1,1,0.0,0.916734406338275
+79,Identify wildfire scars in Dhaka using Landsat 8.,0,1,1,0.0,0.8743867430833082
+80,Calculate NDVI in Amazon Basin using Sentinel-1 SAR.,0,1,1,0.0,0.7471231253187207
+81,Calculate NDWI in Himalayas using Sentinel-2.,0,1,1,0.0,0.9143694575306068
+82,Calculate NDVI in Dhaka using Landsat 8.,0,1,1,0.0,0.8966150149730489
+83,Perform flood inundation mapping in Borneo using MODIS.,1,0,0,0.3732735567545511,0.0
+84,Analyze coastal erosion in Sahara using MODIS.,0,0,1,0.0,0.7778601139343753
+85,Map urban heat island in Florida using Landsat 8.,1,1,1,0.37576624846453,0.793515476767339
+86,Identify wildfire scars in Sydney using Sentinel-2.,1,1,1,0.3709097574454193,0.9642522282666323
+87,Calculate NDWI in Tokyo using Sentinel-2.,0,1,1,-0.0,0.8768355876914676
+88,Calculate deforested area in Amazon Basin using Sentinel-1 SAR.,0,0,1,0.0,0.9345200557898099
+89,Calculate NDWI in Sydney using Landsat 8.,0,1,1,0.0,0.8822654700904369
+90,Calculate NDVI in London using MODIS.,0,1,1,0.0,0.8823804911596597
+91,Calculate NDWI in Mumbai using Landsat 8.,0,1,0,0.0,0.0
+92,Calculate deforested area in New York using Landsat 8.,1,1,1,0.6227817053185963,0.8387164217426101
+93,Calculate deforested area in California using Sentinel-1 SAR.,0,1,1,0.0,0.8876896621552787
+94,Reproject shapefile to EPSG:3857 in Paris using Landsat 8.,0,1,1,0.0,0.8430179769035966
+95,Calculate deforested area in Himalayas using MODIS.,1,1,1,0.8832047645849748,0.8452403018054148
+96,Extract road networks in Dhaka using MODIS.,0,0,1,0.0,0.8552662301225089
+97,Map urban heat island in Amazon Basin using MODIS.,1,0,1,0.4225072725443303,0.8977707017306971
+98,Calculate NDVI in Sydney using MODIS.,0,1,1,0.0,0.8417001102669218
+99,Extract road networks in London using Sentinel-1 SAR.,0,1,1,0.0,0.9804604900458816
+100,Map urban heat island in Paris using Sentinel-1 SAR.,1,1,1,0.39401512585369036,0.8084314158224397
+101,Analyze coastal erosion in California using Landsat 8.,0,1,1,0.0,0.8650502684670913
+102,Analyze coastal erosion in London using MODIS.,1,1,1,0.3215653905767294,0.844821515338066
+103,Calculate NDVI in Amazon Basin using Sentinel-2.,1,1,1,0.41410441136112025,0.9957582307482986
+104,Extract building footprints in Borneo using MODIS.,1,1,1,0.3221835411959223,0.895724382120926
+105,Map urban heat island in London using Sentinel-2.,0,1,1,0.0,0.9625475631574908
+106,Reproject shapefile to EPSG:3857 in California using MODIS.,0,0,1,0.0,0.7611551701570423
+107,Reproject shapefile to EPSG:3857 in Florida using MODIS.,1,1,1,0.37410410086424606,0.9013640212695407
+108,Calculate NDWI in Tokyo using Sentinel-2.,1,0,1,0.6907187379448839,0.951170463649875
+109,Identify wildfire scars in Florida using Landsat 8.,1,1,1,0.0,0.8865827191420339
+110,Calculate NDVI in Tokyo using MODIS.,0,1,1,0.0,0.9652384300052281
+111,Calculate NDWI in Tokyo using MODIS.,0,0,1,0.0,0.8386169239919702
+112,Reproject shapefile to EPSG:3857 in Cairo using Sentinel-2.,1,1,1,0.04678975816653308,0.9927477952148464
+113,Reproject shapefile to EPSG:3857 in London using Sentinel-2.,0,1,1,0.0,1.0
+114,Perform flood inundation mapping in Cairo using Sentinel-1 SAR.,1,1,1,0.3531406441207575,0.8509729151648273
+115,Perform flood inundation mapping in Sahara using Landsat 8.,1,0,1,0.16664789495079219,0.8443597982879383
+116,Extract road networks in Florida using Sentinel-2.,0,1,1,0.0,0.9962707581694161
+117,Calculate deforested area in Dhaka using Sentinel-1 SAR.,1,1,1,0.2200963478161508,1.0
+118,Extract building footprints in Florida using MODIS.,1,1,1,0.735408679816252,0.8381711978277385
+119,Identify wildfire scars in Himalayas using Landsat 8.,0,1,1,0.0,0.8463850546323314
+120,Calculate NDVI in Dhaka using MODIS.,1,1,0,0.6488799170989485,0.0
+121,Reproject shapefile to EPSG:3857 in Sahara using Landsat 8.,0,1,1,0.0,0.7724439591172578
+122,Calculate NDWI in Cairo using Sentinel-1 SAR.,1,1,1,0.21677068118089873,0.8065078442812641
+123,Calculate NDWI in Sahara using Sentinel-2.,0,1,0,0.0,0.0
+124,Reproject shapefile to EPSG:3857 in Sahara using MODIS.,1,1,1,0.5080874210210252,0.8185761947916698
+125,Perform flood inundation mapping in Borneo using Sentinel-1 SAR.,0,0,1,0.0,0.8772252090090575
+126,Calculate NDVI in New York using Landsat 8.,0,0,1,0.0,0.8987371786029217
+127,Calculate NDVI in Borneo using MODIS.,1,1,1,0.3767414283315357,1.0
+128,Reproject shapefile to EPSG:3857 in Florida using Landsat 8.,0,1,1,0.0,0.8001316767408967
+129,Calculate NDVI in Dhaka using MODIS.,0,1,1,0.0,0.9587457918781267
+130,Extract building footprints in Sahara using Landsat 8.,1,0,1,0.49996739606748714,0.8628808924619593
+131,Extract road networks in Borneo using MODIS.,1,0,1,0.3550260901525656,0.8760429032278053
+132,Calculate NDVI in Cairo using Sentinel-2.,0,0,1,0.0,0.9339855593733283
+133,Reproject shapefile to EPSG:3857 in New York using Sentinel-2.,0,1,1,0.0,0.7901822382750161
+134,Calculate deforested area in Paris using Sentinel-2.,0,1,1,0.0,0.9105927796947241
+135,Extract building footprints in Himalayas using Sentinel-2.,0,1,1,0.0,0.8933161766570445
+136,Reproject shapefile to EPSG:3857 in Amazon Basin using Sentinel-2.,0,1,1,0.0,0.919396101120652
+137,Analyze coastal erosion in Paris using Sentinel-1 SAR.,0,1,1,0.0,0.9031334915126255
+138,Analyze coastal erosion in California using MODIS.,1,0,1,0.19479955625064546,1.0
+139,Identify wildfire scars in Amazon Basin using MODIS.,1,1,1,0.5863248634572422,0.8289808012598947
+140,Calculate NDWI in Himalayas using Sentinel-1 SAR.,1,1,1,0.38671761544026195,0.8375202435998546
+141,Analyze coastal erosion in Amazon Basin using Sentinel-1 SAR.,0,1,0,0.0,0.0
+142,Calculate NDVI in Tokyo using Sentinel-2.,0,1,1,0.0,0.8355618304671797
+143,Extract road networks in Sydney using Sentinel-1 SAR.,0,1,1,0.0,0.8290090298154786
+144,Map urban heat island in Mumbai using Sentinel-1 SAR.,0,1,1,0.0,0.9751213224886042
+145,Map urban heat island in Madagascar using Landsat 8.,0,0,1,0.0,0.9936403398391884
+146,Perform flood inundation mapping in London using MODIS.,1,1,1,0.5290817912422151,0.8343402965000419
+147,Analyze coastal erosion in Himalayas using Sentinel-2.,0,1,1,0.0,0.8134115541516617
+148,Calculate deforested area in Mumbai using MODIS.,0,0,1,0.0,0.9177132445109123
+149,Calculate NDVI in Tokyo using MODIS.,0,1,1,0.0,0.8358221564575223
+150,Reproject shapefile to EPSG:3857 in Himalayas using Landsat 8.,1,1,1,0.7253621462922069,0.9306345454204409
